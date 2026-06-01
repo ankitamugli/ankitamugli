@@ -2,7 +2,7 @@
 
 <h3 align="center">
 💻 Java Full Stack Developer | Java • SQL • Web Development
-</h3>
+</h3> 
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=ankitamugli&color=blue" />
