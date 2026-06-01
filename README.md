@@ -1,156 +1,200 @@
 <h1 align="center">Hi 👋, I'm Ankita Mugli</h1>
 
 <h3 align="center">
-💻 Java Full Stack Developer | Java • SQL • Web Development
+💻 Java Full Stack Developer | Java • SQL • JDBC • React.js
 </h3>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=ankitamugli&color=blue" />
+  <img src="https://komarev.com/ghpvc/?username=ankitamugli&color=blue" alt="Profile Views" />
 </p>
 
 ---
 
-# 🚀 About Me
+## 🚀 About Me
 
-- 🎓 Pursuing **B.E. in Computer Science**
-- 💡 Passionate about **Web Development & Problem Solving**
-- 🌱 Currently learning **Core Java, SQL, JDBC & DSA**
-- 👩‍💻 Building real-world projects to improve skills
-- 🤝 Open to **internships & collaboration opportunities**
+🎓 Computer Science Engineering Student
+
+💻 Passionate about Java Development, Web Technologies, and Problem Solving
+
+🌱 Currently Learning:
+
+* Advanced Java
+* JDBC
+* Servlets & JSP
+* React.js
+* Data Structures & Algorithms
+
+🎯 Career Goal:
+
+* Become a Java Full Stack Developer
+* Build scalable web applications
+* Contribute to real-world software projects
+
+🤝 Open to Internship and Entry-Level Opportunities
 
 ---
 
-# 📫 Connect With Me
+## 📫 Connect With Me
 
-- 📧 Email: **akmugli7@gmail.com**
-- 📍 Location: **Bidar, India**
-- 🔗 GitHub: https://github.com/ankitamugli
-- 💼 LinkedIn: https://www.linkedin.com/in/ankita-mugli-1243452b5
+📧 Email: **[akmugli7@gmail.com](mailto:akmugli7@gmail.com)**
+
+💼 LinkedIn: **[www.linkedin.com/in/ankita-mugli-1243452b5](http://www.linkedin.com/in/ankita-mugli-1243452b5)**
+
+🔗 GitHub: **https://github.com/ankitamugli**
+
+📍 Karnataka, India
 
 ---
 
-# 🛠️ Languages & Tools
+## 🛠️ Tech Stack
+
+### Programming Languages
+
+* Java
+* JavaScript
+* Python
+* SQL
+
+### Frontend
+
+* HTML5
+* CSS3
+* React.js
+
+### Backend
+
+* Java
+* JDBC
+* Servlets
+* JSP
+
+### Database
+
+* MySQL
+
+### Tools & Platforms
+
+* Git
+* GitHub
+* Eclipse IDE
+* VS Code
+* Apache Tomcat
+
+---
+
+## 🚀 Featured Projects
+
+### 🏢 Employee Management System
+
+A Java-based web application that performs employee record management using CRUD operations.
+
+**Tech Stack:** Java, JDBC, Servlets, JSP, MySQL
+
+**Features:**
+
+* Employee Registration
+* View Employee Details
+* Update Employee Information
+* Delete Employee Records
+
+---
+
+### 🌐 HTTP Demo Application
+
+A web application demonstrating HTTP requests and responses using Java technologies.
+
+**Tech Stack:** Java, Servlets, JSP, HTML, CSS
+
+**Features:**
+
+* Login Functionality
+* Registration Module
+* Request & Response Handling
+
+---
+
+### 🗄️ Student Management System
+
+A JDBC-based project that manages student records stored in a MySQL database.
+
+**Tech Stack:** Java, JDBC, MySQL
+
+**Features:**
+
+* Insert Records
+* Update Records
+* Delete Records
+* Search Records
+
+---
+
+### 🌐 Portfolio Website
+
+Personal portfolio website showcasing skills, projects, and achievements.
+
+**Tech Stack:** HTML, CSS, JavaScript
+
+---
+
+## 💼 Experience
+
+### Web Development Intern | Dhee Coding Lab
+
+📅 Jan 2026 – Present
+
+* Developed responsive web applications using HTML, CSS, JavaScript, and Java.
+* Worked on SQL database operations and JDBC integration.
+* Collaborated on real-time projects and debugging tasks.
+* Improved application performance and user experience.
+
+---
+
+## 📚 Currently Learning
+
+* Spring Boot
+* React.js
+* Advanced SQL
+* Data Structures & Algorithms
+* REST APIs
+
+---
+
+## 📊 GitHub Stats
 
 <p align="center">
-
-<img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=java&logoColor=white"/>
-
-<img src="https://img.shields.io/badge/MySQL-00758F?style=for-the-badge&logo=mysql&logoColor=white"/>
-
-<img src="https://img.shields.io/badge/JDBC-000000?style=for-the-badge&logo=java&logoColor=white"/>
-
-<img src="https://img.shields.io/badge/HTML-E34F26?style=for-the-badge&logo=html5&logoColor=white"/>
-
-<img src="https://img.shields.io/badge/CSS-1572B6?style=for-the-badge&logo=css3&logoColor=white"/>
-
-<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
-
-<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
-
-<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
-
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-
-<img src="https://img.shields.io/badge/Eclipse_IDE-2C2255?style=for-the-badge&logo=eclipseide&logoColor=white"/>
-
+  <img src="https://github-readme-stats.vercel.app/api?username=ankitamugli&show_icons=true&theme=tokyonight" />
 </p>
-
----
-
-# 🚀 Projects
-
-## 🏨 Hotel Room Booking Web Portal
-
-A responsive web application that allows users to search and book hotel rooms efficiently.
-
-### 🔹 Features
-- Search and compare hotel rooms
-- Real-time room availability
-- Clean and user-friendly interface
-
-### 🛠️ Tech Stack
-HTML, CSS, Java
-
----
-
-## 🤖 Cyber Threat Detection Using Machine Learning
-
-A machine learning project designed to detect and prevent cyber threats using pattern analysis.
-
-### 🔹 Features
-- Detects suspicious activities
-- Uses prediction and pattern analysis
-- Reduces manual monitoring effort
-
-### 🛠️ Tech Stack
-Python, Machine Learning
-
----
-
-## 🗄️ JDBC Student Management Project
-
-A Java JDBC project that connects Java with MySQL database and performs CRUD operations.
-
-### 🔹 Features
-- Insert student records
-- Database connectivity using JDBC
-- SQL query execution
-
-### 🛠️ Tech Stack
-Java, JDBC, MySQL
-
----
-
-# 💼 Experience
-
-## 🏢 Web Development Intern — Dhee Coding Lab
-📅 Jan 2026 - Present
-
-- Developed responsive web pages using HTML, CSS, and JavaScript
-- Worked with SQL for database operations
-- Debugged and optimized application performance
-- Collaborated with team members on real-time projects
-- Participated in coding sessions and workshops
-
----
-
-# 📊 GitHub Stats
 
 <p align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=ankitamugli&show_icons=true&theme=tokyonight" />
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=ankitamugli&theme=tokyonight" />
-
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=ankitamugli&theme=tokyonight" />
 </p>
 
 ---
 
-# 📈 Contribution Graph
+## 🏆 Achievements
 
-<p align="center">
-
-[![Ankita's github activity graph](https://github-readme-activity-graph.vercel.app/graph?username=ankitamugli&theme=tokyo-night)](https://github.com/ankitamugli)
-
-</p>
-
----
-
-# 🌟 Goals
-
-- 🚀 Become a Java Full Stack Developer
-- 📚 Strengthen DSA and backend development skills
-- 💼 Work on real-world impactful projects
-- 📈 Improve coding and problem-solving skills daily
+* Completed multiple Java and Web Development projects
+* Active GitHub contributor
+* Hands-on experience with Java Full Stack technologies
+* Internship experience in Web Development
 
 ---
 
-# ✨ Quote
+## 🎯 2026 Goals
 
-> "Consistency is more important than perfection."
+* Master Spring Boot
+* Improve DSA problem-solving skills
+* Build Full Stack Projects using React & Java
+* Secure a Software Developer Role
+
+---
+
+## ✨ Favorite Quote
+
+> "Consistency beats intensity when building a successful career."
 
 ---
 
 <h3 align="center">
-⭐ Thanks for visiting my profile!
+⭐ Thanks for visiting my profile! ⭐
 </h3>
