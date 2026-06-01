@@ -73,20 +73,6 @@ HTML, CSS, Java
 
 ---
 
-## 🤖 Cyber Threat Detection Using Machine Learning
-
-A machine learning project designed to detect and prevent cyber threats using pattern analysis.
-
-### 🔹 Features
-- Detects suspicious activities
-- Uses prediction and pattern analysis
-- Reduces manual monitoring effort
-
-### 🛠️ Tech Stack
-Python, Machine Learning
-
----
-
 ## 🗄️ JDBC Student Management Project
 
 A Java JDBC project that connects Java with MySQL database and performs CRUD operations.
