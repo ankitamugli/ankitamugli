@@ -23,7 +23,7 @@
 # 📫 Connect With Me
 
 - 📧 Email: **akmugli7@gmail.com**
-- 📍 Location: **Bidar, India**
+- 📍 Location: **Bengaluru, India**
 - 🔗 GitHub: https://github.com/ankitamugli
 - 💼 LinkedIn: https://www.linkedin.com/in/ankita-mugli-1243452b5
 
