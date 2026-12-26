@@ -73,7 +73,7 @@ HTML, CSS, Java
 
 ---
 
-## 🗄️ JDBC Student Management Project
+## 🗄️Student Management Project
 
 A Java JDBC project that connects Java with MySQL database and performs CRUD operations.
 
