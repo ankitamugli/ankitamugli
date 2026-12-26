@@ -14,7 +14,7 @@
 
 - 🎓 Pursuing **B.E. in Computer Science**
 - 💡 Passionate about **Web Development & Problem Solving**
-- 🌱 Currently learning **Core Java, SQL, JDBC & DSA**
+- 🌱 Currently learning **Core Java, SQL, JDBC & DSA ,Spring Boot**
 - 👩‍💻 Building real-world projects to improve skills
 - 🤝 Open to **internships & collaboration opportunities**
 
